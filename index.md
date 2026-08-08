@@ -6,7 +6,6 @@ layout: single
 author_profile: true
 ---
 
-# RESEARCH SUMMARY
 Electrical engineering researcher focused on visual–inertial SLAM and sensor fusion for dynamic, 
 real-world environments. First author of DynaFusion-VIO (IEEE Access, 2026), which couples factor-graph 
 optimization with deep learning-based dynamic-object segmentation to improve navigation robustness. 
