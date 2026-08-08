@@ -60,7 +60,7 @@ plugins:
 author:
   name   : "Reza Mojtahedi"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "Electrical engineering researcher focused on visual–inertial SLAM and sensor fusion for dynamic, real-world environments. First author of DynaFusion-VIO (IEEE Access, 2026), which couples factor-graph optimization with deeplearning-based dynamic-object segmentation to improve navigation robustness. Ranked 1st in the M.Sc. cohort (GPA 19.24/20) at Iran University of Science and Technology (IUST). Seeking a Ph.D. position in robotics to apply and expand my research experience in robot perception, SLAM, sensor fusion, and autonomous navigation."
+  bio    : "Electrical engineering researcher focused on visual–inertial SLAM and sensor fusion for dynamic, real-world environments."
   links:
   #  - label: "Website"
   #    icon: "fas fa-fw fa-link"
